@@ -1,0 +1,4 @@
+# A signing key must never land here: this repository is public.
+*.key
+*.pem
+*.env
