@@ -1,8 +1,8 @@
 {
   "product": "carrycards",
   "hasUpdate": true,
-  "version": "2.0.12",
-  "build": 2049,
-  "url": "https://github.com/Kevhenry/carry-update/releases/download/carrycards-dev-v2.0.12/carrycards-2.0.12-b2049.bin",
-  "signature": "54e3dff1e803fb0509c9a014ce389babb6e469a91adb6f06a92a299a77d1db46891ecf6292515c6c4d4d26670fe7bcb9ca74a2cf66b76d258ceb27397d863b07"
+  "version": "2.0.13",
+  "build": 2050,
+  "url": "https://github.com/Kevhenry/carry-update/releases/download/carrycards-dev-v2.0.13/carrycards-2.0.13-b2050.bin",
+  "signature": "c81051e491f5fadd17dc34f8363791ba48f72b5f8528010fef89e98ef6749d98ee7d36a42cb110bfdbef15b91c6fe4ab1ec19e74240858e13f833537a289d308"
 }
