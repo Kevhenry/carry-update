@@ -1,8 +1,8 @@
 {
   "hasUpdate": true,
   "product": "carryboards",
-  "signature": "bf076a28717199bcd07392bec68fcc9e58feaeb083bd0898dce676b35a31db9e590c2f7654efcdef6e3d4f4e8037c47f9851edee6691be9ef291abaafbd45f07",
-  "build": 204,
-  "version": "0.2.0",
-  "url": "https://github.com/Kevhenry/carry-update/releases/download/carryboards-dev-v0.2.0/carryboards-0.2.0-b204.bin"
+  "signature": "b83affc52f0158e7fe1550461d9326a57647b5603272a8885e79d56b9fb172680fa6884f6bc201fdf4ccda34f79d6bf252a3bc265c3c93b270fcb459ad2e140b",
+  "build": 223,
+  "version": "0.2.1",
+  "url": "https://github.com/Kevhenry/carry-update/releases/download/carryboards-dev-v0.2.1/carryboards-0.2.1-b223.bin"
 }
