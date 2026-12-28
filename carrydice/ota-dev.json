@@ -1,8 +1,8 @@
 {
   "hasUpdate": true,
   "product": "carrydice",
-  "signature": "df35f175a08fbe2952f068939ff5ec35e87a2e626641484d9ada317cf2af78588cdfc116125717a66f9f8d76fa5ae24fdd5e5fa5b9560e60dd95a37ac8372206",
-  "build": 170,
-  "version": "0.2.0",
-  "url": "https://github.com/Kevhenry/carry-update/releases/download/carrydice-dev-v0.2.0/carrydice-0.2.0-b170.bin"
+  "signature": "3d48851ca40730d95b3244fd7ce56d9564f0f0ae83dfea0e8f55e2da307a7c6a28d3b0d1d6f3cdf00e76b384a066d90b06f772dd5ac6cbbb8024cbc9b9d2770a",
+  "build": 186,
+  "version": "0.2.1",
+  "url": "https://github.com/Kevhenry/carry-update/releases/download/carrydice-dev-v0.2.1/carrydice-0.2.1-b186.bin"
 }
